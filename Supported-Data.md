@@ -1,0 +1,1 @@
+The application accepts these kinds of inputs:
